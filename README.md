@@ -49,7 +49,6 @@ Smart-Hand-Sanitizer-IoT/
 │   ├── dashboard.php
 │   ├── index.php
 │   └── logout.php
-├── .gitignore
 └── README.md
 ```
 
@@ -174,10 +173,14 @@ Jangan mengklaim hasil pengujian yang belum dilakukan. Simpan foto, tangkapan la
 ## Identitas proyek
 
 - Nama proyek: Smart Hand Sanitizer Dispenser
-- Tema: Internet of Things (IoT)
-- Nama kelompok: [Isi nama kelompok]
-- Anggota: [Isi nama dan NIM anggota]
+- Nama kelompok: Tengangan Batin
+- Nomor Kelompok: 62
+- Anggota:
+## 👥 Nama Anggota Kelompok
 
-## Lisensi
-
-Tambahkan lisensi jika kelompok memang ingin mengizinkan penggunaan ulang kode. Jika belum ditentukan, repositori ini belum menetapkan lisensi.
+| No. | Nama Anggota | NIM |
+|:---:|---|:---:|
+| 1 | Nurul Imaniah | 123240025 |
+| 2 | Adelia Nurrahmawati | 123240048 |
+| 3 | Sri Arwati | 123140255 |
+| 4 | Puput Septiani | 123240263 |

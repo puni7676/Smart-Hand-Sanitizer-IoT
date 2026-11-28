@@ -2,8 +2,6 @@
 
 Proyek akhir Praktikum Internet of Things (IoT). Sistem dispenser hand sanitizer otomatis menggunakan ESP32 dan sensor IR. Pompa dikendalikan secara lokal oleh ESP32 melalui relay, sedangkan data kondisi perangkat dikirim melalui Wi-Fi ke PHP API pada XAMPP dan disimpan ke MySQL untuk ditampilkan pada dashboard web.
 
-> Catatan: repositori ini berisi source code dan template konfigurasi. Isi file rahasia lokal (`secrets.h` dan `config.php`) sebelum menjalankan sistem. Jangan commit file tersebut.
-
 ## Fitur
 
 - Deteksi tangan menggunakan sensor inframerah (IR).

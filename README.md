@@ -2,8 +2,6 @@
 
 Proyek akhir Praktikum Internet of Things (IoT). Sistem dispenser hand sanitizer otomatis menggunakan ESP32 dan sensor IR. Pompa dikendalikan secara lokal oleh ESP32 melalui relay, sedangkan data kondisi perangkat dikirim melalui Wi-Fi ke PHP API pada XAMPP dan disimpan ke MySQL untuk ditampilkan pada dashboard web.
 
-> Catatan: repositori ini berisi source code dan template konfigurasi. Isi file rahasia lokal (`secrets.h` dan `config.php`) sebelum menjalankan sistem. Jangan commit file tersebut.
-
 ## Fitur
 
 - Deteksi tangan menggunakan sensor inframerah (IR).
@@ -34,16 +32,32 @@ Pompa dikendalikan secara lokal oleh ESP32 berdasarkan pembacaan sensor IR. Dash
 ```text
 Smart-Hand-Sanitizer-IoT/
 ├── arduino/
-│   ├── Smart_Hand_Sanitizer/
-│   │   ├── Smart_Hand_Sanitizer.ino
-│   │   └── secrets.example.h
-│   └── tests/
-│       └── README.md
+│   └── Smart_Sanitizer_XAMPP/
+│       ├── Smart_Sanitizer_XAMPP.ino
+│       └── secrets.example.h
 ├── database/
 │   └── smart_sanitizer_xampp.sql
 ├── docs/
 │   ├── wiring-pinout.md
 │   └── hasil-pengujian-template.md
+├── tests/
+│   ├── test_ir/
+│   │   └── test_ir.ino
+│   ├── test_ultrasonic/
+│   │   └── test_ultrasonic.ino
+│   ├── test_relay/
+│   │   └── test_relay.ino
+│   ├── test_pump/
+│   │   └── test_pump.ino
+│   ├── test_lcd/
+│   │   └── test_lcd.ino
+│   ├── test_buzzer/
+│   │   └── test_buzzer.ino
+│   ├── test_wifi/
+│   │   └── test_wifi.ino
+│   ├── test_api/
+│   │   └── test_api.ino
+│   └── README.md
 ├── web/
 │   ├── api/
 │   │   └── device.php
@@ -177,9 +191,13 @@ Jangan mengklaim hasil pengujian yang belum dilakukan. Simpan foto, tangkapan la
 
 - Nama proyek: Smart Hand Sanitizer Dispenser
 - Tema: Internet of Things (IoT)
-- Nama kelompok: [Isi nama kelompok]
-- Anggota: [Isi nama dan NIM anggota]
+- Nama kelompok: Tegangan Batin
+- Anggota:
 
-## Lisensi
-
-Tambahkan lisensi jika kelompok memang ingin mengizinkan penggunaan ulang kode. Jika belum ditentukan, repositori ini belum menetapkan lisensi.
+Nama Anggota Kelompok
+| No. | Nama Anggota | NIM |
+|:---:|--------------|-----|
+| 1 | Nurul Imaniah | 123240025 |
+| 2 | Adelia Nurrahmawati | 123240048 |
+| 3 | Sri Arwati | 123240255 |
+| 4 | Puput Septiani | 123240263 |

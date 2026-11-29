@@ -18,7 +18,7 @@ Isi kolom hasil dan bukti setelah pengujian benar-benar dilakukan. Jangan mengis
 ## Dokumentasi
 
 Tambahkan tautan atau nama file bukti:
-- Foto rangkaian:
+- Foto rangkaian: <img width="741" height="480" alt="image" src="https://github.com/user-attachments/assets/852f8c38-8665-4b08-b3f5-591db96330cf" />
 - Foto alat:
 - Screenshot Serial Monitor:
 - Screenshot dashboard:

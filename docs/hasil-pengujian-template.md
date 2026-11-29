@@ -4,16 +4,22 @@ Isi kolom hasil dan bukti setelah pengujian benar-benar dilakukan. Jangan mengis
 
 | No. | Skenario pengujian | Kondisi/hasil yang diharapkan | Hasil aktual | Bukti (foto/log) |
 |---:|---|---|---|---|
-| 1 | ESP32 dinyalakan | Sistem mulai dan relay berada pada kondisi aman/off | | |
-| 2 | Tidak ada tangan di depan sensor IR | Sensor menunjukkan tidak ada tangan; pompa tidak aktif | | |
-| 3 | Tangan didekatkan ke sensor IR | Sensor mendeteksi tangan dan ESP32 memproses satu pemicu | | |
-| 4 | Pompa diaktifkan | Cairan keluar dan pompa berhenti sesuai durasi program | | |
-| 5 | Tangan dijauhkan lalu didekatkan kembali | Sistem siap untuk siklus semprotan berikutnya setelah jeda | | |
-| 6 | HC-SR04 membaca tangki | Jarak dan estimasi volume tampil dengan nilai yang masuk akal | | |
-| 7 | LCD | Informasi status perangkat/cairan tampil sesuai program | | |
-| 8 | Buzzer | Bunyi peringatan sesuai kondisi yang diprogram | | |
-| 9 | ESP32 mengirim data ke PHP API | API memberi respons sukses dan data tersimpan | | |
-| 10 | Dashboard dibuka | Status online, level cairan, dan riwayat tampil dari database | | |
+| 1 | ESP32 dinyalakan | Sistem mulai dan relay berada pada kondisi aman/off | ESP32 berhasil menyala dan menjalankan inisialisasi sistem. Koneksi Wi-Fi berhasil dilakukan dan sistem kontrol lokal aktif | ====================================
+SMART HAND SANITIZER ESP32
+XAMPP + PHP + MYSQL
+====================================
+[TES] Buzzer GPIO25
+[TES] Buzzer selesai
+[SYSTEM] Kontrol lokal aktif |
+| 2 | Tidak ada tangan di depan sensor IR | Sensor menunjukkan tidak ada tangan; pompa tidak aktif |	Sensor IR menunjukkan kondisi Tangan=TIDAK, sistem dalam keadaan siap, dan pompa berada dalam kondisi OFF | |
+| 3 | Tangan didekatkan ke sensor IR | Sensor mendeteksi tangan dan ESP32 memproses satu pemicu | Sensor IR berhasil mendeteksi tangan dan menampilkan pesan [IR] TANGAN TERDETEKSI pada Serial Monitor | |
+| 4 | Pompa diaktifkan | Cairan keluar dan pompa berhenti sesuai durasi program |	ESP32 mengaktifkan relay dan pompa DC. Serial Monitor menampilkan [POMPA] ON IR, kemudian pompa berhenti secara otomatis dengan total penggunaan bertambah | |
+| 5 | Tangan dijauhkan lalu didekatkan kembali | Sistem siap untuk siklus semprotan berikutnya setelah jeda | Sistem berhasil mendeteksi tangan secara berulang setelah tangan dijauhkan. Pompa kembali aktif dan jumlah penggunaan meningkat dari 1 hingga 4 kali | |
+| 6 | HC-SR04 membaca tangki | Jarak dan estimasi volume tampil dengan nilai yang masuk akal | Sensor HC-SR04 berhasil membaca jarak sekitar 5,81–6,96 cm dengan estimasi sisa cairan 309,12–353,31 mL dan level 62–71% | |
+| 7 | LCD | Informasi status perangkat/cairan tampil sesuai program | Belum terdapat bukti log yang menunjukkan tampilan LCD secara langsung. Perlu verifikasi melalui pengamatan atau dokumentasi LCD | |
+| 8 | Buzzer | Bunyi peringatan sesuai kondisi yang diprogram | Program pengujian buzzer GPIO25 berhasil dijalankan dan menampilkan pesan [TES] Buzzer selesai. Bunyi fisik perlu dipastikan melalui pengujian langsung | |
+| 9 | ESP32 mengirim data ke PHP API | API memberi respons sukses dan data tersimpan | ESP32 berhasil terhubung ke Wi-Fi dan server XAMPP. Pengiriman data mendapatkan respons berhasil, baik ketika pompa ON maupun OFF | |
+| 10 | Dashboard dibuka | Status online, level cairan, dan riwayat tampil dari database | Log menunjukkan pengiriman data ke XAMPP berhasil. Tampilan data pada dashboard perlu dibuktikan menggunakan screenshot website | |
 
 ## Dokumentasi
 

@@ -14,12 +14,3 @@ Isi kolom hasil dan bukti setelah pengujian benar-benar dilakukan. Jangan mengis
 | 8 | Buzzer | Bunyi peringatan sesuai kondisi yang diprogram | Program pengujian buzzer GPIO25 berhasil dijalankan dan menampilkan pesan [TES] Buzzer selesai. Bunyi fisik perlu dipastikan melalui pengujian langsung | <img width="198" height="29" alt="image" src="https://github.com/user-attachments/assets/07d9d9ce-b8c1-492a-b12b-563f9ded3e48" /> |
 | 9 | ESP32 mengirim data ke PHP API | API memberi respons sukses dan data tersimpan | ESP32 berhasil terhubung ke Wi-Fi dan server XAMPP. Pengiriman data mendapatkan respons berhasil, baik ketika pompa ON maupun OFF | <img width="382" height="208" alt="image" src="https://github.com/user-attachments/assets/262b1187-edc5-4c0a-a43b-31f83d9fcc38" /> |
 | 10 | Dashboard dibuka | Status online, level cairan, dan riwayat tampil dari database | Log menunjukkan pengiriman data ke XAMPP berhasil. Tampilan data pada dashboard perlu dibuktikan menggunakan screenshot website | <img width="957" height="865" alt="image" src="https://github.com/user-attachments/assets/430f75b4-7b3b-44d4-98e9-b47de994b18f" /> |
-
-## Dokumentasi
-
-Tambahkan tautan atau nama file bukti:
-- Foto rangkaian: 
-- Foto alat:
-- Screenshot Serial Monitor:
-- Screenshot dashboard:
-- Video demonstrasi:

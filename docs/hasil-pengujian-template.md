@@ -4,13 +4,7 @@ Isi kolom hasil dan bukti setelah pengujian benar-benar dilakukan. Jangan mengis
 
 | No. | Skenario pengujian | Kondisi/hasil yang diharapkan | Hasil aktual | Bukti (foto/log) |
 |---:|---|---|---|---|
-| 1 | ESP32 dinyalakan | Sistem mulai dan relay berada pada kondisi aman/off | ESP32 berhasil menyala dan menjalankan inisialisasi sistem. Koneksi Wi-Fi berhasil dilakukan dan sistem kontrol lokal aktif | ====================================
-SMART HAND SANITIZER ESP32
-XAMPP + PHP + MYSQL
-====================================
-[TES] Buzzer GPIO25
-[TES] Buzzer selesai
-[SYSTEM] Kontrol lokal aktif |
+| 1 | ESP32 dinyalakan | Sistem mulai dan relay berada pada kondisi aman/off | ESP32 berhasil menyala dan menjalankan inisialisasi sistem. Koneksi Wi-Fi berhasil dilakukan dan sistem kontrol lokal aktif | <img width="362" height="225" alt="image" src="https://github.com/user-attachments/assets/e3757312-c189-4506-879e-e37ee1895cf0" /> |
 | 2 | Tidak ada tangan di depan sensor IR | Sensor menunjukkan tidak ada tangan; pompa tidak aktif |	Sensor IR menunjukkan kondisi Tangan=TIDAK, sistem dalam keadaan siap, dan pompa berada dalam kondisi OFF | |
 | 3 | Tangan didekatkan ke sensor IR | Sensor mendeteksi tangan dan ESP32 memproses satu pemicu | Sensor IR berhasil mendeteksi tangan dan menampilkan pesan [IR] TANGAN TERDETEKSI pada Serial Monitor | |
 | 4 | Pompa diaktifkan | Cairan keluar dan pompa berhenti sesuai durasi program |	ESP32 mengaktifkan relay dan pompa DC. Serial Monitor menampilkan [POMPA] ON IR, kemudian pompa berhenti secara otomatis dengan total penggunaan bertambah | |
